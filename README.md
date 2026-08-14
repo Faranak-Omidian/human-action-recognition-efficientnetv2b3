@@ -98,7 +98,7 @@ pip install -r requirements.txt
 Then run:
 
 python src/train.py
-Limitations
+### Limitations
 
 The experiment was conducted with limited computational resources, so the training configuration uses only two epochs.
 
